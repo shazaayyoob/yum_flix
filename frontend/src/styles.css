@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFEFD5; /* peach */
+  font-family: "Poppins", sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Cinzel", serif;
+  color: #FFD700; /* gold */
+}
+
+button {
+  background-color: #FFA07A; /* salmon */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #FFB6C1; /* pink */
+  transform: scale(1.05);
+}
+
+input {
+  padding: 10px;
+  border: 2px solid #FFA07A;
+  border-radius: 10px;
+  margin: 10px;
+  background-color: #FFF5EE;
+}
